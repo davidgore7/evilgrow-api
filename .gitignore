@@ -1,0 +1,5 @@
+vendor/
+logs/
+images/
+config.php
+*.dump
